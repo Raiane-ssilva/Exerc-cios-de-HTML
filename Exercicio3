@@ -1,0 +1,82 @@
+<html>
+
+ <head>
+    <title>
+        Sistemas de Informação IFFar
+    </title>
+    <meta charset="UFT-8">
+ </head>
+
+ <body>
+<h1> Instituto Federal farroupilha 2024 </h1>
+    <ul>
+        <li>São borja</li>
+            <ol>
+                <li>Sistemas de informação</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+                <li>Licenciatura em matemática</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+            </ol>
+        <li>Alegrete</li>
+            <ol>
+                <li>Sistemas de informação</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+                <li>Licenciatura em matemática</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+            </ol>
+        <li>Uruguaiana</li>
+            <ol>
+                <li>Sistemas de informação</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+                <li>Licenciatura em matemática</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+            </ol>
+        <li>Jaguari</li>
+            <ol>
+                <li>Sistemas de informação</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+                <li>Licenciatura em matemática</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+            </ol>
+        <li>Santa rosa</li>
+            <ol>
+                <li>Sistemas de informação</li>
+                <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+                <li>Licenciatura em matemática</li>
+                    <ul>
+                        <li>Matéria 1</li>
+                        <li>Matéria 2</li>
+                    </ul>
+            </ol>
+
+    </ul>
+
+ </body>
+</html>
